@@ -1,0 +1,1499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoVault Bank - Complete Banking System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- First Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark first-navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#home"><i class="fas fa-university"></i>NeoVault Bank</a>
+            
+            <!-- Search Bar -->
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Search services, accounts, help..." id="searchInput">
+                <button class="search-btn" id="searchBtn"><i class="fas fa-search"></i></button>
+                <div class="search-results" id="searchResults">
+                    <!-- Search results will be populated here -->
+                </div>
+            </div>
+            
+            <div class="navbar-actions">
+                <!-- Notification Bell -->
+                <div class="notification-bell" id="notificationBell">
+                    <i class="far fa-bell"></i>
+                    <span class="notification-count">3</span>
+                    <div class="notification-dropdown" id="notificationDropdown">
+                        <div class="notification-header">
+                            <h5>Notifications</h5>
+                            <span class="badge bg-primary">3 New</span>
+                        </div>
+                        <div class="notification-list">
+                            <div class="notification-item unread">
+                                <div class="notification-title">Security Alert</div>
+                                <div class="notification-text">New login detected from unknown device</div>
+                                <div class="notification-time">2 hours ago</div>
+                            </div>
+                            <div class="notification-item unread">
+                                <div class="notification-title">Payment Received</div>
+                                <div class="notification-text">You've received a payment of $500</div>
+                                <div class="notification-time">5 hours ago</div>
+                            </div>
+                            <div class="notification-item unread">
+                                <div class="notification-title">Account Update</div>
+                                <div class="notification-text">Your account statement is ready</div>
+                                <div class="notification-time">1 day ago</div>
+                            </div>
+                            <div class="notification-item">
+                                <div class="notification-title">Promotional Offer</div>
+                                <div class="notification-text">Special interest rates on savings accounts</div>
+                                <div class="notification-time">3 days ago</div>
+                            </div>
+                        </div>
+                        <div class="notification-actions">
+                            <a href="#" class="btn btn-sm btn-outline-primary">View All</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Dark Mode Toggle -->
+                <button class="dark-mode-toggle" id="darkModeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                
+                <!-- User Dropdown -->
+                <div class="user-dropdown">
+                    <button class="user-dropdown-toggle" id="userDropdownToggle">
+                        <div class="user-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <span>Account</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="user-dropdown-menu" id="userDropdownMenu">
+                        <div class="user-dropdown-header">
+                            <strong>Welcome to NeoVault</strong>
+                            <p class="mb-0 small">Access your account</p>
+                        </div>
+                        <a href="#" class="user-dropdown-item" id="loginDropdownBtn">
+                            <i class="fas fa-sign-in-alt"></i>
+                            <span>Login</span>
+                        </a>
+                        <a href="#" class="user-dropdown-item" id="registerDropdownBtn">
+                            <i class="fas fa-user-plus"></i>
+                            <span>Register</span>
+                        </a>
+                        <div class="user-dropdown-divider"></div>
+                        <div class="p-3">
+                            <p class="small mb-2">Or sign in with:</p>
+                            <div class="social-login">
+                                <button class="social-btn facebook">
+                                    <i class="fab fa-facebook-f"></i>
+                                    <span>Facebook</span>
+                                </button>
+                                <button class="social-btn google">
+                                    <i class="fab fa-google"></i>
+                                    <span>Google</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Second Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light second-navbar">
+        <div class="container">
+            <div class="navbar-nav">
+                <a class="nav-link active" href="#home">Home</a>
+                <a class="nav-link" href="#about">About</a>
+                <a class="nav-link" href="#employees">Employees</a>
+                <a class="nav-link" href="#goals">Bank Goals</a>
+                <a class="nav-link" href="#future-plans">Future Plan</a>
+                <a class="nav-link" href="#services">Services</a>
+                <a class="nav-link" href="#gallery-section">Gallery</a>
+                <a class="nav-link" href="#how-it-works">How It Works</a>
+                <a class="nav-link" href="#pricing-section">Pricing</a>
+                <a class="nav-link" href="#contact-section">Contact Us</a>
+                <a class="nav-link" href="#notices">Notice</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Enhanced Navigation Bar -->
+    <div class="navbar-enhanced">
+        <ul>
+            <li class="active">
+                <a href="#home">
+                    <ion-icon name="home-outline"></ion-icon>
+                </a>
+            </li>
+            <li>
+                <a href="#about">
+                    <ion-icon name="information-circle-outline"></ion-icon>
+                </a>
+            </li>
+            <li>
+                <a href="#employees">
+                    <ion-icon name="people-outline"></ion-icon>
+                </a>
+            </li>
+            <li>
+                <a href="#goals">
+                    <ion-icon name="flag-outline"></ion-icon>
+                </a>
+            </li>
+            <li>
+                <a href="#future-plans">
+                    <ion-icon name="rocket-outline"></ion-icon>
+                </a>
+            </li>
+            <li>
+                <a href="#services">
+                    <ion-icon name="card-outline"></ion-icon>
+                </a>
+            </li>
+            <li>
+                <a href="#notices">
+                    <ion-icon name="notifications-outline"></ion-icon>
+                </a>
+            </li>
+            <div id="marker"></div>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="floating-shapes">
+            <div class="shape"></div>
+            <div class="shape"></div>
+            <div class="shape"></div>
+            <div class="shape"></div>
+            <div class="shape"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold">Welcome to NeoVault Bank</h1>
+                    <p class="lead">Your trusted financial partner for over 50 years</p>
+                    <p>We serve more than 2 million customers worldwide with innovative banking solutions tailored to your needs.</p>
+                    <div class="d-flex gap-3 mt-4">
+                        <a href="#about" class="btn btn-hero btn-animated">Learn More About Us</a>
+                        <a href="#login" class="btn btn-outline-light btn-animated">Get Started</a>
+                    </div>
+                    <div class="mt-4">
+                        <div class="row">
+                            <div class="col-4">
+                                <div class="text-center">
+                                    <h3 class="text-warning">500+</h3>
+                                    <small>Branches</small>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="text-center">
+                                    <h3 class="text-warning">2M+</h3>
+                                    <small>Customers</small>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="text-center">
+                                    <h3 class="text-warning">50+</h3>
+                                    <small>Years</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <div class="banking-illustration">
+                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300' viewBox='0 0 400 300'><rect width='400' height='300' fill='%231a4f8c' opacity='0.1' rx='15'/><path d='M200,100 Q250,50 300,100 T400,100' stroke='%23ffffff' stroke-width='3' fill='none'/><path d='M200,150 Q250,100 300,150 T400,150' stroke='%23ffffff' stroke-width='3' fill='none'/><path d='M200,200 Q250,150 300,200 T400,200' stroke='%23ffffff' stroke-width='3' fill='none'/><circle cx='200' cy='100' r='8' fill='%23ff6b35'/><circle cx='300' cy='100' r='8' fill='%23ff6b35'/><circle cx='200' cy='150' r='8' fill='%23ff6b35'/><circle cx='300' cy='150' r='8' fill='%23ff6b35'/><circle cx='200' cy='200' r='8' fill='%23ff6b35'/><circle cx='300' cy='200' r='8' fill='%23ff6b35'/><text x='200' y='250' font-family='Arial' font-size='18' fill='%23ffffff' text-anchor='middle'>Secure Banking</text></svg>" 
+                             alt="Banking Illustration" class="img-fluid hover-zoom">
+                    </div>
+                    <div class="mt-4">
+                        <div class="security-badge">
+                            <i class="fas fa-shield-alt me-2"></i>
+                            <span>256-bit SSL Encryption</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">About NeoVault Bank</h2>
+            <div class="row">
+                <div class="col-lg-6">
+                    <p class="lead">NeoVault Bank is one of the leading financial institutions in the country, established in 1972. With over 500 branches nationwide and a strong digital presence, we provide comprehensive banking services to individuals and businesses.</p>
+                    <p>Our mission is to empower our customers to achieve their financial goals through innovative products, personalized service, and cutting-edge technology. We believe in building long-term relationships based on trust, transparency, and mutual success.</p>
+                    <p>We are committed to maintaining the highest standards of integrity, transparency, and customer satisfaction. Our team of over 5,000 dedicated professionals works tirelessly to deliver exceptional banking experiences.</p>
+                    
+                    <div class="mt-4">
+                        <h4 class="mb-3">Our History</h4>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <h5>1972 - Foundation</h5>
+                                <p>NeoVault Bank was established with a vision to provide accessible banking services to everyone.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <h5>1985 - Expansion</h5>
+                                <p>We expanded to 50 branches across the country, becoming a national bank.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <h5>2000 - Digital Innovation</h5>
+                                <p>Launched our first online banking platform, revolutionizing customer experience.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <h5>2015 - International Presence</h5>
+                                <p>Expanded our services internationally with branches in 5 countries.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <h5>2023 - Future Ready</h5>
+                                <p>Continuing to innovate with AI-powered banking and blockchain technology.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <div class="stat-card hover-lift">
+                                <div class="stat-number">500+</div>
+                                <div class="stat-label">Branches</div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="stat-card hover-lift">
+                                <div class="stat-number">5,000+</div>
+                                <div class="stat-label">Employees</div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="stat-card hover-lift">
+                                <div class="stat-number">2M+</div>
+                                <div class="stat-label">Customers</div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="stat-card hover-lift">
+                                <div class="stat-number">$50B+</div>
+                                <div class="stat-label">Assets</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="chart-container hover-glow">
+                        <h5 class="mb-4">Customer Satisfaction Rate</h5>
+                        <div class="progress mb-2">
+                            <div class="progress-bar bg-success" style="width: 94%">94%</div>
+                        </div>
+                        <small>Based on 2023 customer feedback surveys</small>
+                    </div>
+                    
+                    <div class="security-tip mt-4 hover-zoom">
+                        <h5><i class="fas fa-shield-alt me-2"></i>Security First</h5>
+                        <p class="mb-0">We use advanced encryption and multi-factor authentication to protect your financial data.</p>
+                    </div>
+
+                    <div class="awards-section mt-4">
+                        <h5><i class="fas fa-trophy me-2"></i>Awards & Recognition</h5>
+                        <div class="row mt-3">
+                            <div class="col-6">
+                                <div class="award-item text-center">
+                                    <i class="fas fa-award text-warning fa-2x"></i>
+                                    <p class="mb-0 small">Best Digital Bank 2023</p>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="award-item text-center">
+                                    <i class="fas fa-medal text-info fa-2x"></i>
+                                    <p class="mb-0 small">Customer Service Excellence</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery-section" class="site-section">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="section-title mb-3">Our Gallery</h2>
+                    <p class="lead">Explore moments from our banking journey and community events</p>
+                </div>
+            </div>
+
+            <div class="gallery-filters">
+                <button class="btn btn-primary active" data-filter="*">All</button>
+                <button class="btn btn-outline-primary" data-filter="events">Events</button>
+                <button class="btn btn-outline-primary" data-filter="party">Party</button>
+                <button class="btn btn-outline-primary" data-filter="holidays">Holidays</button>
+                <button class="btn btn-outline-primary" data-filter="branches">Branches</button>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Event Images -->
+                <div class="gallery-item" data-category="events">
+                    <img src="https://via.placeholder.com/400x300/1a4f8c/ffffff?text=Bank+Event" alt="Bank Event">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">
+                            <h4>Annual Meeting 2023</h4>
+                            <p>Our successful annual shareholders meeting</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="events">
+                    <img src="https://via.placeholder.com/400x300/2c7dbe/ffffff?text=Financial+Seminar" alt="Financial Seminar">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">
+                            <h4>Financial Literacy Seminar</h4>
+                            <p>Educating our community about financial management</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Party Images -->
+                <div class="gallery-item" data-category="party">
+                    <img src="https://via.placeholder.com/400x300/ff6b35/ffffff?text=Employee+Party" alt="Employee Party">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">
+                            <h4>Employee Appreciation</h4>
+                            <p>Celebrating our dedicated team members</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Holiday Images -->
+                <div class="gallery-item" data-category="holidays">
+                    <img src="https://via.placeholder.com/400x300/71bc42/ffffff?text=Christmas+Event" alt="Christmas Event">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">
+                            <h4>Christmas Charity</h4>
+                            <p>Spreading holiday cheer in the community</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="holidays">
+                    <img src="https://via.placeholder.com/400x300/17a2b8/ffffff?text=Eid+Celebration" alt="Eid Celebration">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">
+                            <h4>Eid Celebration</h4>
+                            <p>Traditional celebrations with our team</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Branch Images -->
+                <div class="gallery-item" data-category="branches">
+                    <img src="https://via.placeholder.com/400x300/343a40/ffffff?text=Main+Branch" alt="Main Branch">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">
+                            <h4>Main Branch</h4>
+                            <p>Our flagship banking location</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="site-section">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="section-title mb-3">How It Works</h2>
+                    <p class="lead">Simple steps to start banking with NeoVault</p>
+                </div>
+            </div>
+
+            <div class="how-it-works-container">
+                <div class="how-it-works-timeline">
+                    <!-- Step 1 -->
+                    <div class="works-step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <div class="step-icon">
+                                <i class="fas fa-user-plus"></i>
+                            </div>
+                            <h4>Create Account</h4>
+                            <p>Sign up online or visit any branch with your identification documents. Our digital onboarding takes less than 10 minutes.</p>
+                            <ul>
+                                <li>Digital verification</li>
+                                <li>Instant account number</li>
+                                <li>Mobile banking access</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="works-step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <div class="step-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <h4>Download App</h4>
+                            <p>Get our mobile banking app from App Store or Google Play. Access your accounts anytime, anywhere with full security.</p>
+                            <ul>
+                                <li>Biometric login</li>
+                                <li>24/7 access</li>
+                                <li>Secure transactions</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="works-step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <div class="step-icon">
+                                <i class="fas fa-credit-card"></i>
+                            </div>
+                            <h4>Get Your Card</h4>
+                            <p>Receive your personalized debit card within 3-5 business days. Activate it instantly through our mobile app.</p>
+                            <ul>
+                                <li>Contactless payments</li>
+                                <li>ATM access worldwide</li>
+                                <li>Rewards program</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="works-step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <div class="step-icon">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <h4>Start Banking</h4>
+                            <p>Begin managing your finances with our complete suite of banking services and personalized financial advice.</p>
+                            <ul>
+                                <li>Smart savings</li>
+                                <li>Investment options</li>
+                                <li>Loan facilities</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing-section" class="site-section bg-light">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="section-title mb-3">Our Pricing Plans</h2>
+                    <p class="lead">Choose the perfect plan for your banking needs</p>
+                </div>
+            </div>
+
+            <div class="pricing-toggle text-center mb-5">
+                <div class="btn-group" role="group">
+                    <input type="radio" class="btn-check" name="pricing-period" id="monthly" autocomplete="off" checked>
+                    <label class="btn btn-outline-primary" for="monthly">Monthly</label>
+                    
+                    <input type="radio" class="btn-check" name="pricing-period" id="yearly" autocomplete="off">
+                    <label class="btn btn-outline-primary" for="yearly">Yearly (Save 20%)</label>
+                </div>
+            </div>
+
+            <div class="pricing-container">
+                <div class="row">
+                    <!-- Basic Plan -->
+                    <div class="col-md-4 mb-4">
+                        <div class="pricing-card">
+                            <div class="pricing-header">
+                                <div class="pricing-icon">
+                                    <i class="fas fa-piggy-bank"></i>
+                                </div>
+                                <h3 class="pricing-title">Basic</h3>
+                                <div class="pricing-price">
+                                    <span class="pricing-amount" data-monthly="500">৳500</span>
+                                    <span class="pricing-period">/month</span>
+                                </div>
+                            </div>
+                            <ul class="pricing-features">
+                                <li><i class="fas fa-check"></i> Free Online Banking</li>
+                                <li><i class="fas fa-check"></i> Mobile Banking App</li>
+                                <li><i class="fas fa-check"></i> Debit Card</li>
+                                <li><i class="fas fa-check"></i> 5 Free ATM Withdrawals</li>
+                                <li><i class="fas fa-times"></i> Premium Rewards</li>
+                                <li><i class="fas fa-times"></i> Investment Advice</li>
+                                <li><i class="fas fa-times"></i> Priority Support</li>
+                            </ul>
+                            <div class="pricing-cta">
+                                <button class="btn btn-outline-primary w-100">Get Started</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Premium Plan (Most Popular) -->
+                    <div class="col-md-4 mb-4">
+                        <div class="pricing-card popular">
+                            <div class="pricing-header">
+                                <div class="pricing-icon">
+                                    <i class="fas fa-crown"></i>
+                                </div>
+                                <h3 class="pricing-title">Premium</h3>
+                                <div class="pricing-price">
+                                    <span class="pricing-amount" data-monthly="1200">৳1,200</span>
+                                    <span class="pricing-period">/month</span>
+                                </div>
+                            </div>
+                            <ul class="pricing-features">
+                                <li><i class="fas fa-check"></i> All Basic Features</li>
+                                <li><i class="fas fa-check"></i> Unlimited ATM Withdrawals</li>
+                                <li><i class="fas fa-check"></i> Premium Rewards Program</li>
+                                <li><i class="fas fa-check"></i> Travel Insurance</li>
+                                <li><i class="fas fa-check"></i> Investment Portfolio</li>
+                                <li><i class="fas fa-check"></i> Financial Advisor</li>
+                                <li><i class="fas fa-times"></i> Business Banking</li>
+                            </ul>
+                            <div class="pricing-cta">
+                                <button class="btn btn-primary w-100">Get Started</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Business Plan -->
+                    <div class="col-md-4 mb-4">
+                        <div class="pricing-card">
+                            <div class="pricing-header">
+                                <div class="pricing-icon">
+                                    <i class="fas fa-briefcase"></i>
+                                </div>
+                                <h3 class="pricing-title">Business</h3>
+                                <div class="pricing-price">
+                                    <span class="pricing-amount" data-monthly="2500">৳2,500</span>
+                                    <span class="pricing-period">/month</span>
+                                </div>
+                            </div>
+                            <ul class="pricing-features">
+                                <li><i class="fas fa-check"></i> All Premium Features</li>
+                                <li><i class="fas fa-check"></i> Business Accounts</li>
+                                <li><i class="fas fa-check"></i> Merchant Services</li>
+                                <li><i class="fas fa-check"></i> Payroll Management</li>
+                                <li><i class="fas fa-check"></i> Tax Advisory</li>
+                                <li><i class="fas fa-check"></i> Dedicated Manager</li>
+                                <li><i class="fas fa-check"></i> 24/7 Priority Support</li>
+                            </ul>
+                            <div class="pricing-cta">
+                                <button class="btn btn-outline-primary w-100">Get Started</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- Employees Section -->
+    <section id="employees" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Meet Our Team</h2>
+            <p class="text-center mb-5">Our dedicated professionals committed to your financial success</p>
+            
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="business-card-container">
+                        <div class="business-card">
+                            <!-- Front of the card -->
+                            <div class="card-face card-front">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80" alt="Mahady Riyad" class="profile-pic">
+                                <div class="card-name">Mahady Riyad</div>
+                                <div class="card-title">CHIEF EXECUTIVE OFFICER</div>
+                                <div class="card-divider"></div>
+                                <div class="contact-info">
+                                    <div class="contact-item">
+                                        <i class="fas fa-phone"></i>
+                                        <span>+1 (555) 123-4567</span>
+                                    </div>
+                                    <div class="contact-item">
+                                        <i class="fas fa-envelope"></i>
+                                        <span>mahady.riyad@neovault.com</span>
+                                    </div>
+                                    <div class="contact-item">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        <span>Dhaka, Bangladesh</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Back of the card -->
+                            <div class="card-face card-back">
+                                <div class="back-title">Let's Connect</div>
+                                <div class="back-subtitle">Follow me on social media for updates and collaborations</div>
+                                <div class="social-icons">
+                                    <a href="#" class="social-icon facebook">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="social-icon instagram">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                    <a href="#" class="social-icon github">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="#" class="social-icon linkedin">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="social-icon gmail">
+                                        <i class="fas fa-envelope"></i>
+                                    </a>
+                                </div>
+                                <div class="contact-text">Hover to flip back to front</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <div class="business-card-container">
+                        <div class="business-card">
+                            <!-- Front of the card -->
+                            <div class="card-face card-front">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80" alt="Arif Khan" class="profile-pic">
+                                <div class="card-name">Arif Khan</div>
+                                <div class="card-title">CHIEF TECHNOLOGY OFFICER</div>
+                                <div class="card-divider"></div>
+                                <div class="contact-info">
+                                    <div class="contact-item">
+                                        <i class="fas fa-phone"></i>
+                                        <span>+1 (555) 987-6543</span>
+                                    </div>
+                                    <div class="contact-item">
+                                        <i class="fas fa-envelope"></i>
+                                        <span>arif.khan@neovault.com</span>
+                                    </div>
+                                    <div class="contact-item">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        <span>Dhaka, Bangladesh</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Back of the card -->
+                            <div class="card-face card-back">
+                                <div class="back-title">Let's Connect</div>
+                                <div class="back-subtitle">Follow me on social media for updates and collaborations</div>
+                                <div class="social-icons">
+                                    <a href="#" class="social-icon facebook">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="social-icon instagram">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                    <a href="#" class="social-icon github">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="#" class="social-icon linkedin">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="social-icon gmail">
+                                        <i class="fas fa-envelope"></i>
+                                    </a>
+                                </div>
+                                <div class="contact-text">Hover to flip back to front</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <div class="business-card-container">
+                        <div class="business-card">
+                            <!-- Front of the card -->
+                            <div class="card-face card-front">
+                                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80" alt="Sara Hossain" class="profile-pic">
+                                <div class="card-name">Sara Hossain</div>
+                                <div class="card-title">HEAD OF CUSTOMER SERVICE</div>
+                                <div class="card-divider"></div>
+                                <div class="contact-info">
+                                    <div class="contact-item">
+                                        <i class="fas fa-phone"></i>
+                                        <span>+1 (555) 456-7890</span>
+                                    </div>
+                                    <div class="contact-item">
+                                        <i class="fas fa-envelope"></i>
+                                        <span>sara.hossain@neovault.com</span>
+                                    </div>
+                                    <div class="contact-item">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        <span>Dhaka, Bangladesh</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Back of the card -->
+                            <div class="card-face card-back">
+                                <div class="back-title">Let's Connect</div>
+                                <div class="back-subtitle">Follow me on social media for updates and collaborations</div>
+                                <div class="social-icons">
+                                    <a href="#" class="social-icon facebook">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="social-icon instagram">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                    <a href="#" class="social-icon github">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="#" class="social-icon linkedin">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="social-icon gmail">
+                                        <i class="fas fa-envelope"></i>
+                                    </a>
+                                </div>
+                                <div class="contact-text">Hover to flip back to front</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+             <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="business-card-container">
+                        <div class="business-card">
+                            <!-- Front of the card -->
+                            <div class="card-face card-front">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80" alt="Mahady Riyad" class="profile-pic">
+                                <div class="card-name">Mahady Riyad</div>
+                                <div class="card-title">CHIEF EXECUTIVE OFFICER</div>
+                                <div class="card-divider"></div>
+                                <div class="contact-info">
+                                    <div class="contact-item">
+                                        <i class="fas fa-phone"></i>
+                                        <span>+1 (555) 123-4567</span>
+                                    </div>
+                                    <div class="contact-item">
+                                        <i class="fas fa-envelope"></i>
+                                        <span>mahady.riyad@neovault.com</span>
+                                    </div>
+                                    <div class="contact-item">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        <span>Dhaka, Bangladesh</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Back of the card -->
+                            <div class="card-face card-back">
+                                <div class="back-title">Let's Connect</div>
+                                <div class="back-subtitle">Follow me on social media for updates and collaborations</div>
+                                <div class="social-icons">
+                                    <a href="#" class="social-icon facebook">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="social-icon instagram">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                    <a href="#" class="social-icon github">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="#" class="social-icon linkedin">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="social-icon gmail">
+                                        <i class="fas fa-envelope"></i>
+                                    </a>
+                                </div>
+                                <div class="contact-text">Hover to flip back to front</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <div class="business-card-container">
+                        <div class="business-card">
+                            <!-- Front of the card -->
+                            <div class="card-face card-front">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80" alt="Arif Khan" class="profile-pic">
+                                <div class="card-name">Arif Khan</div>
+                                <div class="card-title">CHIEF TECHNOLOGY OFFICER</div>
+                                <div class="card-divider"></div>
+                                <div class="contact-info">
+                                    <div class="contact-item">
+                                        <i class="fas fa-phone"></i>
+                                        <span>+1 (555) 987-6543</span>
+                                    </div>
+                                    <div class="contact-item">
+                                        <i class="fas fa-envelope"></i>
+                                        <span>arif.khan@neovault.com</span>
+                                    </div>
+                                    <div class="contact-item">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        <span>Dhaka, Bangladesh</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Back of the card -->
+                            <div class="card-face card-back">
+                                <div class="back-title">Let's Connect</div>
+                                <div class="back-subtitle">Follow me on social media for updates and collaborations</div>
+                                <div class="social-icons">
+                                    <a href="#" class="social-icon facebook">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="social-icon instagram">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                    <a href="#" class="social-icon github">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="#" class="social-icon linkedin">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="social-icon gmail">
+                                        <i class="fas fa-envelope"></i>
+                                    </a>
+                                </div>
+                                <div class="contact-text">Hover to flip back to front</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <div class="business-card-container">
+                        <div class="business-card">
+                            <!-- Front of the card -->
+                            <div class="card-face card-front">
+                                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80" alt="Sara Hossain" class="profile-pic">
+                                <div class="card-name">Sara Hossain</div>
+                                <div class="card-title">HEAD OF CUSTOMER SERVICE</div>
+                                <div class="card-divider"></div>
+                                <div class="contact-info">
+                                    <div class="contact-item">
+                                        <i class="fas fa-phone"></i>
+                                        <span>+1 (555) 456-7890</span>
+                                    </div>
+                                    <div class="contact-item">
+                                        <i class="fas fa-envelope"></i>
+                                        <span>sara.hossain@neovault.com</span>
+                                    </div>
+                                    <div class="contact-item">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        <span>Dhaka, Bangladesh</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Back of the card -->
+                            <div class="card-face card-back">
+                                <div class="back-title">Let's Connect</div>
+                                <div class="back-subtitle">Follow me on social media for updates and collaborations</div>
+                                <div class="social-icons">
+                                    <a href="#" class="social-icon facebook">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="social-icon instagram">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                    <a href="#" class="social-icon github">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="#" class="social-icon linkedin">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="social-icon gmail">
+                                        <i class="fas fa-envelope"></i>
+                                    </a>
+                                </div>
+                                <div class="contact-text">Hover to flip back to front</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bank Goals Section -->
+    <section id="goals" class="section-padding">
+        <div class="container">
+            <h2 class="section-title text-center">Our Strategic Goals</h2>
+            <p class="text-center mb-5">We are committed to achieving excellence in banking through these strategic goals</p>
+            
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="bank-goal">
+                        <i class="fas fa-shield-alt goal-icon"></i>
+                        <h4>Security First</h4>
+                        <p>Implementing the highest security standards to protect customer data and transactions against emerging threats.</p>
+                        <div class="progress mt-3">
+                            <div class="progress-bar bg-success" style="width: 90%">90%</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="bank-goal">
+                        <i class="fas fa-hand-holding-usd goal-icon"></i>
+                        <h4>Financial Inclusion</h4>
+                        <p>Expanding access to banking services for underserved communities through innovative solutions.</p>
+                        <div class="progress mt-3">
+                            <div class="progress-bar bg-info" style="width: 75%">75%</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="bank-goal">
+                        <i class="fas fa-leaf goal-icon"></i>
+                        <h4>Sustainable Banking</h4>
+                        <p>Promoting environmentally responsible banking practices and investments for a greener future.</p>
+                        <div class="progress mt-3">
+                            <div class="progress-bar bg-success" style="width: 65%">65%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-4">
+                <div class="col-md-4">
+                    <div class="bank-goal">
+                        <i class="fas fa-mobile-alt goal-icon"></i>
+                        <h4>Digital Transformation</h4>
+                        <p>Enhancing our digital platforms to provide seamless, personalized banking experiences.</p>
+                        <div class="progress mt-3">
+                            <div class="progress-bar bg-primary" style="width: 85%">85%</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="bank-goal">
+                        <i class="fas fa-users goal-icon"></i>
+                        <h4>Customer Centricity</h4>
+                        <p>Putting customers at the center of everything we do through personalized service and support.</p>
+                        <div class="progress mt-3">
+                            <div class="progress-bar bg-warning" style="width: 88%">88%</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="bank-goal">
+                        <i class="fas fa-chart-line goal-icon"></i>
+                        <h4>Sustainable Growth</h4>
+                        <p>Achieving balanced growth while maintaining financial stability and shareholder value.</p>
+                        <div class="progress mt-3">
+                            <div class="progress-bar bg-info" style="width: 82%">82%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Our Banking Services</h2>
+            <p class="text-center mb-5">Comprehensive financial solutions tailored to meet your unique needs</p>
+            
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="service-card">
+                        <i class="fas fa-piggy-bank service-icon"></i>
+                        <h4>Savings Accounts</h4>
+                        <p>High-interest savings accounts with flexible terms to help you grow your money securely.</p>
+                        <div class="service-features">
+                            <span class="badge bg-primary">4.5% APY</span>
+                            <span class="badge bg-success">No Fees</span>
+                        </div>
+                        <a href="#login" class="btn btn-outline-primary mt-3 btn-animated">Open Account</a>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="service-card">
+                        <i class="fas fa-home service-icon"></i>
+                        <h4>Home Loans</h4>
+                        <p>Competitive mortgage rates with flexible repayment options to make your dream home a reality.</p>
+                        <div class="service-features">
+                            <span class="badge bg-primary">3.2% Rate</span>
+                            <span class="badge bg-success">30 Years</span>
+                        </div>
+                        <a href="#home-loan-form" class="btn btn-outline-primary mt-3 btn-animated">Apply Now</a>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="service-card">
+                        <i class="fas fa-credit-card service-icon"></i>
+                        <h4>Credit Cards</h4>
+                        <p>Rewards, cashback, and low-interest credit cards with advanced security features.</p>
+                        <div class="service-features">
+                            <span class="badge bg-primary">5% Cashback</span>
+                            <span class="badge bg-success">0% APR</span>
+                        </div>
+                        <a href="#credit-card-form" class="btn btn-outline-primary mt-3 btn-animated">Get Card</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-4">
+                <div class="col-md-4">
+                    <div class="service-card">
+                        <i class="fas fa-chart-pie service-icon"></i>
+                        <h4>Investment Services</h4>
+                        <p>Expert guidance and diverse investment options to help you build wealth over time.</p>
+                        <div class="service-features">
+                            <span class="badge bg-primary">Stocks</span>
+                            <span class="badge bg-success">Bonds</span>
+                        </div>
+                        <a href="#login" class="btn btn-outline-primary mt-3 btn-animated">Invest Now</a>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="service-card">
+                        <i class="fas fa-university service-icon"></i>
+                        <h4>Business Banking</h4>
+                        <p>Tailored solutions for businesses of all sizes, from startups to established corporations.</p>
+                        <div class="service-features">
+                            <span class="badge bg-primary">Loans</span>
+                            <span class="badge bg-success">Merchant</span>
+                        </div>
+                        <a href="#login" class="btn btn-outline-primary mt-3 btn-animated">Learn More</a>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="service-card">
+                        <i class="fas fa-shield-alt service-icon"></i>
+                        <h4>Insurance</h4>
+                        <p>Comprehensive insurance products to protect what matters most to you and your family.</p>
+                        <div class="service-features">
+                            <span class="badge bg-primary">Life</span>
+                            <span class="badge bg-success">Health</span>
+                        </div>
+                        <a href="#login" class="btn btn-outline-primary mt-3 btn-animated">Get Quote</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notices Section -->
+    <section id="notices" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Notices & Announcements</h2>
+            
+            <div class="notice-board">
+                <div class="notice-item">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <h5><i class="fas fa-bullhorn text-warning me-2"></i>System Maintenance</h5>
+                        <span class="badge bg-warning">Important</span>
+                    </div>
+                    <p class="mb-1">Our online banking system will be undergoing maintenance on Saturday, October 15th from 2:00 AM to 6:00 AM. During this time, online and mobile banking services may be temporarily unavailable.</p>
+                    <small class="text-muted">Posted: September 28, 2023</small>
+                </div>
+                
+                <div class="notice-item">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <h5><i class="fas fa-gift text-success me-2"></i>New Mobile App Features</h5>
+                        <span class="badge bg-success">New</span>
+                    </div>
+                    <p class="mb-1">We've added new features to our mobile banking app, including biometric login, spending analytics, and personalized financial insights. Update your app to enjoy these enhancements.</p>
+                    <small class="text-muted">Posted: September 20, 2023</small>
+                </div>
+                
+                <div class="notice-item">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <h5><i class="fas fa-exclamation-triangle text-danger me-2"></i>Fraud Alert</h5>
+                        <span class="badge bg-danger">Critical</span>
+                    </div>
+                    <p class="mb-1">Be aware of phishing attempts claiming to be from NeoVault Bank. We will never ask for your password, PIN, or sensitive information via email, phone, or text message.</p>
+                    <small class="text-muted">Posted: September 15, 2023</small>
+                </div>
+                
+                <div class="notice-item">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <h5><i class="fas fa-percentage text-info me-2"></i>Interest Rate Update</h5>
+                        <span class="badge bg-info">Update</span>
+                    </div>
+                    <p class="mb-1">New interest rates for savings accounts effective October 1st. Check your account for details. We're committed to offering competitive rates to help your money grow.</p>
+                    <small class="text-muted">Posted: September 10, 2023</small>
+                </div>
+                
+                <div class="notice-item">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <h5><i class="fas fa-calendar-alt text-primary me-2"></i>Holiday Schedule</h5>
+                        <span class="badge bg-primary">Notice</span>
+                    </div>
+                    <p class="mb-1">All branches will be closed on Monday, October 9th for the national holiday. Our online and mobile banking services will remain available 24/7.</p>
+                    <small class="text-muted">Posted: September 5, 2023</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  <!-- Login Section -->
+<section id="login" class="section-padding bg-light">
+  <div class="container">
+    <!-- Login Form -->
+    <div id="loginContainer" class="login-container">
+      <h2 class="text-center mb-4">Login to Your Account</h2>
+      <form id="loginForm">
+        <div class="mb-3">
+          <label for="username" class="form-label">Username or Email</label>
+          <input
+            type="text"
+            class="form-control"
+            id="username"
+            placeholder="Enter your username"
+            required
+          />
+        </div>
+        <div class="mb-3">
+          <label for="password" class="form-label">Password</label>
+          <input
+            type="password"
+            class="form-control"
+            id="password"
+            placeholder="Enter your password"
+            required
+          />
+        </div>
+        <div class="mb-3 form-check">
+          <input type="checkbox" class="form-check-input" id="rememberMe" />
+          <label class="form-check-label" for="rememberMe">Remember me</label>
+        </div>
+
+        <!-- Login Button -->
+        <button type="submit" class="btn btn-primary w-100 btn-animated">
+          Login
+        </button>
+
+        <div class="text-center mt-3">
+          <a href="#" id="forgotPasswordLink" class="text-decoration-none">
+            Forgot password?
+          </a>
+        </div>
+      </form>
+
+      <div class="text-center mt-4">
+        <p>
+          Don't have an account?
+          <a href="#" id="showRegisterForm" class="text-decoration-none">
+            Sign up here
+          </a>
+        </p>
+      </div>
+
+      <div id="loginMessage" class="alert-message"></div>
+    </div>
+  </div>
+</section>
+
+            <!-- Registration Form -->
+            <div id="registerContainer" class="login-container" style="display: none;">
+                <h2 class="text-center mb-4">Create Account</h2>
+                <form id="registerForm">
+                    <div class="mb-3">
+                        <label for="regName" class="form-label">Full Name</label>
+                        <input type="text" class="form-control" id="regName" placeholder="Your full name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="regUser" class="form-label">Username</label>
+                        <input type="text" class="form-control" id="regUser" placeholder="Unique username" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="regEmail" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="regEmail" placeholder="name@example.com" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="regPhone" class="form-label">Phone</label>
+                        <input type="tel" class="form-control" id="regPhone" placeholder="+8801XXXXXXXXX">
+                    </div>
+                    <div class="mb-3">
+                        <label for="regDeposit" class="form-label">Initial Deposit (৳)</label>
+                        <input type="number" class="form-control" id="regDeposit" value="0" min="0">
+                    </div>
+                    <div class="mb-3">
+                        <label for="regPin" class="form-label">PIN (4-digit)</label>
+                        <input type="password" class="form-control" id="regPin" placeholder="1234" maxlength="4" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="regPass" class="form-label">Password</label>
+                        <input type="password" class="form-control" id="regPass" placeholder="Create a password" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="regPass2" class="form-label">Confirm Password</label>
+                        <input type="password" class="form-control" id="regPass2" placeholder="Confirm password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100 btn-animated">Create Account</button>
+                </form>
+                
+                <div class="text-center mt-4">
+                    <p>Already have an account? <a href="#" id="showLoginForm" class="text-decoration-none">Sign in here</a></p>
+                </div>
+                
+                <div id="registerMessage" class="alert-message"></div>
+            </div>
+
+            <!-- Forgot Password Form -->
+            <div id="forgotPasswordContainer" class="login-container" style="display: none;">
+                <h2 class="text-center mb-4">Reset Password</h2>
+                <form id="forgotPasswordForm">
+                    <div class="mb-3">
+                        <label for="resetEmail" class="form-label">Email Address</label>
+                        <input type="email" class="form-control" id="resetEmail" placeholder="Enter your email" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100 btn-animated">Send Reset Link</button>
+                </form>
+                
+                <div class="text-center mt-4">
+                    <p>Remember your password? <a href="#" id="showLoginFromForgot" class="text-decoration-none">Sign in here</a></p>
+                </div>
+                
+                <div id="forgotPasswordMessage" class="alert-message"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact-section" class="site-section">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="section-title mb-3">Contact Us</h2>
+                    <p class="lead">Get in touch with our banking experts</p>
+                </div>
+            </div>
+
+            <div class="contact-container">
+                <div class="row">
+                    <div class="col-lg-4 mb-4">
+                        <div class="contact-info">
+                            <h4 class="mb-4">Get in Touch</h4>
+                            
+                            <div class="contact-method" data-type="phone">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h5>Phone</h5>
+                                    <p>+880 1XXX-XXXXXX</p>
+                                    <small>Available 24/7</small>
+                                </div>
+                            </div>
+
+                            <div class="contact-method" data-type="email">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h5>Email</h5>
+                                    <p>support@neovault.com</p>
+                                    <small>Quick response guaranteed</small>
+                                </div>
+                            </div>
+
+                            <div class="contact-method" data-type="address">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h5>Head Office</h5>
+                                    <p>123 Finance Street, Banking District<br>Dhaka 1212, Bangladesh</p>
+                                    <small>Open 9AM - 5PM</small>
+                                </div>
+                            </div>
+
+                            <div class="contact-method" data-type="chat">
+                                <div class="contact-icon">
+                                    <i class="fas fa-comments"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h5>Live Chat</h5>
+                                    <p>Available on website</p>
+                                    <small>Instant support</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-8">
+                        <div class="contact-form-container">
+                            <h4 class="mb-4">Send us a Message</h4>
+                            <form class="contact-form">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label for="name" class="form-label">Full Name *</label>
+                                            <input type="text" class="form-control" id="name" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label for="email" class="form-label">Email Address *</label>
+                                            <input type="email" class="form-control" id="email" required>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label for="phone" class="form-label">Phone Number</label>
+                                            <input type="tel" class="form-control" id="phone">
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label for="subject" class="form-label">Subject *</label>
+                                            <input type="text" class="form-control" id="subject" required>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="message" class="form-label">Message *</label>
+                                    <textarea class="form-control" id="message" rows="5" required></textarea>
+                                </div>
+
+                                <div class="form-group">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="newsletter">
+                                        <label class="form-check-label" for="newsletter">
+                                            Subscribe to our newsletter for updates
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary btn-lg w-100">
+                                    <i class="fas fa-paper-plane me-2"></i> Send Message
+                                </button>
+                            </form>
+                        </div>
+
+                        <div class="map-container">
+                            <div class="map-placeholder">
+                                <div class="loading-spinner"></div>
+                                <p>Loading map...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-3"><i class="fas fa-university me-2"></i>NeoVault Bank</h5>
+                    <p>Your trusted financial partner for over 50 years. We're committed to providing exceptional banking services with integrity and innovation.</p>
+                    <div class="social-links mt-3">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-linkedin-in fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-instagram fa-lg"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#home" class="text-white text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="#about" class="text-white text-decoration-none">About Us</a></li>
+                        <li class="mb-2"><a href="#employees" class="text-white text-decoration-none">Our Team</a></li>
+                        <li class="mb-2"><a href="#services" class="text-white text-decoration-none">Services</a></li>
+                        <li class="mb-2"><a href="#notices" class="text-white text-decoration-none">Notices</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="mb-3">Services</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Personal Banking</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Business Banking</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Loans & Mortgages</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Investment Services</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Insurance</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 mb-4">
+                    <h5 class="mb-3">Contact Us</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-map-marker-alt me-2"></i> 123 Finance Street, City, State 12345</li>
+                        <li class="mb-2"><i class="fas fa-phone me-2"></i> 1-800-NEOVAULT</li>
+                        <li class="mb-2"><i class="fas fa-envelope me-2"></i> info@neovault.com</li>
+                        <li class="mb-2"><i class="fas fa-clock me-2"></i> Mon-Fri: 9am-5pm, Sat: 10am-2pm</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <hr class="my-4">
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <p>&copy; 2023 NeoVault Bank. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="#" class="text-white text-decoration-none me-3">Privacy Policy</a>
+                    <a href="#" class="text-white text-decoration-none me-3">Terms of Service</a>
+                    <a href="#" class="text-white text-decoration-none">Security</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Button -->
+    <button class="chatbot-btn pulse" id="chatbotToggle">
+        <i class="fas fa-robot"></i>
+    </button>
+
+    <!-- Chatbot Container -->
+    <div class="chatbot-container" id="chatbotContainer">
+        <div class="chatbot-header">
+            <h5><i class="fas fa-robot"></i> Mr. Bank - Your Banking Assistant</h5>
+            <button class="chatbot-close" id="chatbotClose"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages">
+            <div class="message bot-message">
+                Hello! I'm Mr. Bank, your virtual banking assistant. How can I help you today?
+            </div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbotInput" placeholder="Type your message here...">
+            <button id="chatbotSend"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
